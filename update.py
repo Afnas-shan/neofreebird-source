@@ -4,7 +4,7 @@ releases=json.load(urllib.request.urlopen(req))
 def versions(kind):
  out=[]
  for r in releases:
-  if r.get("draft"): continue
+  if r.get("draft") or r.get("prerelease"): continue
   v=r["tag_name"].lstrip("v")
   if not v.startswith("7."): continue
   ipa=next((a for a in r["assets"] if kind in a["name"] and a["name"].endswith(".ipa")),None)
