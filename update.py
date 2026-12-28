@@ -9,7 +9,7 @@ def versions(kind):
   if not v.startswith("7."): continue
   ipa=next((a for a in r["assets"] if kind in a["name"] and a["name"].endswith(".ipa")),None)
   if not ipa: continue
-  out.append({"version":v,"buildVersion":"1","date":r["published_at"][:10],"localizedDescription":(r.get("body") or "")[:500],"downloadURL":ipa["browser_download_url"],"size":ipa["size"],"minOSVersion":"15.0"})
+  out.append({"version":v,"buildVersion":"1","date":r["published_at"][:10],"localizedDescription":(r.get("body") or "")[:2000],"downloadURL":ipa["browser_download_url"],"size":ipa["size"],"minOSVersion":"15.0"})
  return out
 apps=[]
 for name,kind,bundle in [("NeoFreeBird Twitter","Twitter","com.atebits.Tweetie2.twitter"),("NeoFreeBird X","-X_","com.atebits.Tweetie2")]:
