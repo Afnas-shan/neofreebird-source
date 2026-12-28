@@ -1,1 +1,182 @@
-{"name":"NeoFreeBird (auto)","identifier":"com.afnas.neofreebird-source","sourceURL":"https://raw.githubusercontent.com/Afnas-shan/neofreebird-source/main/apps.json","apps":[{"name":"NeoFreeBird Twitter","bundleIdentifier":"com.atebits.Tweetie2.twitter","developerName":"NeoFreeBird","subtitle":"Auto-updated","localizedDescription":"NeoFreeBird Twitter","iconURL":"https://github.com/NeoFreeBird.png","tintColor":"#1D9BF0","versions":[{"version":"7.5.0","buildVersion":"1","date":"2026-12-28","localizedDescription":"Latest","downloadURL":"https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa","size":307207635,"minOSVersion":"15.0"}],"appPermissions":{"entitlements":[],"privacy":{}}},{"name":"NeoFreeBird X","bundleIdentifier":"com.atebits.Tweetie2","developerName":"NeoFreeBird","subtitle":"Auto-updated","localizedDescription":"NeoFreeBird X","iconURL":"https://github.com/NeoFreeBird.png","tintColor":"#000000","versions":[{"version":"7.5.0","buildVersion":"1","date":"2026-12-28","localizedDescription":"Latest","downloadURL":"https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa","size":280271774,"minOSVersion":"15.0"}],"appPermissions":{"entitlements":[],"privacy":{}}}],"news":[]}
+{
+  "name": "NeoFreeBird (auto)",
+  "identifier": "com.afnas.neofreebird-source",
+  "sourceURL": "https://raw.githubusercontent.com/Afnas-shan/neofreebird-source/main/apps.json",
+  "apps": [
+    {
+      "name": "NeoFreeBird Twitter",
+      "bundleIdentifier": "com.atebits.Tweetie2.twitter",
+      "developerName": "NeoFreeBird",
+      "subtitle": "Auto-updated from GitHub releases",
+      "localizedDescription": "NeoFreeBird, auto-updated hourly from NeoFreeBird/app GitHub releases.",
+      "iconURL": "https://github.com/NeoFreeBird.png",
+      "tintColor": "#1D9BF0",
+      "versions": [
+        {
+          "version": "7.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-17",
+          "localizedDescription": "# Version 7.5.0\r\n\r\n## New Features\r\n- Updated X to 12.53\r\n- Updated the \u201cCopy Profile Details\u201d menu to use the newer menu design\r\n- Added an option to download only audio from a video\r\n- Added an option to change the format of the date and time a user joined by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/409\r\n- Added an option to open the app to the \u201cFollowing\u201d tab by default\r\n\r\n## Fixes\r\n- Fixed basically all the login and tweeting issues. Do a fresh install if you have been expe",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa",
+          "size": 307207635,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.4.2",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "localizedDescription": "# Version 7.4.2\r\n\r\n## Fixes\r\n- Fixed tweets and replies being unable to be sent\r\n- Fixed extremely slow loading times by @tristanpinto in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n## New Contributors\r\n* @tristanpinto made their first contribution in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.1...v7.4.2",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
+          "size": 295337284,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.4.1",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "localizedDescription": "# Version 7.4.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Added a manual login button (click this once you\u2019ve finished logging in through the web view but are stuck at the home timeline)\r\n- Turning on \u201cHide Blocked Retweets\u201d now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Upd",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
+          "size": 295331780,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.4.0",
+          "buildVersion": "1",
+          "date": "2026-11-30",
+          "localizedDescription": "# Version 7.4.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the \u201cCalls\u201d button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated \u201cBlock Link Tracking\u201d to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the \u201cVideos\u201d and \u201cArticles\u201d tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental \u201cUndo refres",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
+          "size": 322963218,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.3.1",
+          "buildVersion": "1",
+          "date": "2026-11-06",
+          "localizedDescription": "# Version 7.3.1\r\n\r\n## New Features\r\n- Add a toggle for the Split View on iPad\r\n- Add support for the Split View on macOS (tested) and iPhone Duo (untested)\r\n- Added a toggle to hide the \u201cMade on X\u201d footer\r\n- Added a section in settings to thank all translators for NeoFreeBird!\r\n- Updated X to 12.39\r\n\r\n## Fixes\r\n- Fixed the sharing domain not working\r\n- Fixed issues with custom tints and the classic tab bar\r\n- Fixed tab labels not showing on the old design\r\n- Fixed the legacy tab selector not res",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.1/NeoFreeBird-sideloaded-Twitter_7.3.1_12.39.ipa",
+          "size": 273601732,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.3.0",
+          "buildVersion": "1",
+          "date": "2026-10-28",
+          "localizedDescription": "# Version 7.3.0\r\n\r\n## New Features\r\n- Updated X to 12.38.1 (this now natively supports the iPhone Duo)\r\n- Added experimental support for the Liquid Glass redesign. Most features have been adapted for it, but a couple aren\u2019t possible to implement (see \u201cKnown Issues\u201d)\r\n- Added an option to hide the \"Videos for you\" timeline module by @vancez in https://github.com/NeoFreeBird/app/pull/159\r\n- Hide the \u201cGame\u201d tab at the top of the timeline when a basketball game is ongoing\r\n- Added an option to reset",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.0/NeoFreeBird-sideloaded-Twitter_7.3.0_12.38.1.ipa",
+          "size": 269779010,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.2.0",
+          "buildVersion": "1",
+          "date": "2026-10-16",
+          "localizedDescription": "# Version 7.2.0\r\n\r\n## New Features\r\n- Added an option to choose the default reply sort\r\n- Updated X to 12.33\r\n- Added an option to hide retweets and quotes from the \u201cFor You\u201d page\r\n- Added option to convert [t.co](http://t.co/) links and remove link tracking by @PEEKPerformer in https://github.com/NeoFreeBird/app/pull/135\r\n- Updated NFB settings to use the new settings design. You now hold the bird (or X) on the For You page to access NFB settings\r\n- Brought back the Tweet source labels!\r\n- Remo",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.2.0/NeoFreeBird-sideloaded-Twitter_7.2.0_12.33.ipa",
+          "size": 259047406,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.1.1",
+          "buildVersion": "1",
+          "date": "2026-10-10",
+          "localizedDescription": "# Version 7.1.1\r\n\r\nStarting from v7, NeoFreeBird will use web logins to access the platform. It\u2019s recommended you do a fresh install of this version to avoid conflicts with web and native accounts.\r\n\r\n1. Open the app.\r\n2. Complete the login flow in the web view that shows up (passkeys don\u2019t work here, so make sure you have another form of 2FA if applicable).\r\n3. The app may crash, that\u2019s normal (it helps ensure the credentials are saved).\r\n4. Reopen the app, and you should be at your \u201cFor you\u201d p",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.1.1/NeoFreeBird-sideloaded-Twitter_7.1.1_12.31.1.ipa",
+          "size": 257046586,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "NeoFreeBird X",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "NeoFreeBird",
+      "subtitle": "Auto-updated from GitHub releases",
+      "localizedDescription": "NeoFreeBird, auto-updated hourly from NeoFreeBird/app GitHub releases.",
+      "iconURL": "https://github.com/NeoFreeBird.png",
+      "tintColor": "#1D9BF0",
+      "versions": [
+        {
+          "version": "7.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-17",
+          "localizedDescription": "# Version 7.5.0\r\n\r\n## New Features\r\n- Updated X to 12.53\r\n- Updated the \u201cCopy Profile Details\u201d menu to use the newer menu design\r\n- Added an option to download only audio from a video\r\n- Added an option to change the format of the date and time a user joined by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/409\r\n- Added an option to open the app to the \u201cFollowing\u201d tab by default\r\n\r\n## Fixes\r\n- Fixed basically all the login and tweeting issues. Do a fresh install if you have been expe",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
+          "size": 280271774,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.4.2",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "localizedDescription": "# Version 7.4.2\r\n\r\n## Fixes\r\n- Fixed tweets and replies being unable to be sent\r\n- Fixed extremely slow loading times by @tristanpinto in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n## New Contributors\r\n* @tristanpinto made their first contribution in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.1...v7.4.2",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+          "size": 268423146,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.4.1",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "localizedDescription": "# Version 7.4.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Added a manual login button (click this once you\u2019ve finished logging in through the web view but are stuck at the home timeline)\r\n- Turning on \u201cHide Blocked Retweets\u201d now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Upd",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-X_7.4.1_12.51.ipa",
+          "size": 268417642,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.4.0",
+          "buildVersion": "1",
+          "date": "2026-11-30",
+          "localizedDescription": "# Version 7.4.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the \u201cCalls\u201d button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated \u201cBlock Link Tracking\u201d to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the \u201cVideos\u201d and \u201cArticles\u201d tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental \u201cUndo refres",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "size": 296052296,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.3.1",
+          "buildVersion": "1",
+          "date": "2026-11-06",
+          "localizedDescription": "# Version 7.3.1\r\n\r\n## New Features\r\n- Add a toggle for the Split View on iPad\r\n- Add support for the Split View on macOS (tested) and iPhone Duo (untested)\r\n- Added a toggle to hide the \u201cMade on X\u201d footer\r\n- Added a section in settings to thank all translators for NeoFreeBird!\r\n- Updated X to 12.39\r\n\r\n## Fixes\r\n- Fixed the sharing domain not working\r\n- Fixed issues with custom tints and the classic tab bar\r\n- Fixed tab labels not showing on the old design\r\n- Fixed the legacy tab selector not res",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.1/NeoFreeBird-sideloaded-X_7.3.1_12.39.ipa",
+          "size": 276966090,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.3.0",
+          "buildVersion": "1",
+          "date": "2026-10-28",
+          "localizedDescription": "# Version 7.3.0\r\n\r\n## New Features\r\n- Updated X to 12.38.1 (this now natively supports the iPhone Duo)\r\n- Added experimental support for the Liquid Glass redesign. Most features have been adapted for it, but a couple aren\u2019t possible to implement (see \u201cKnown Issues\u201d)\r\n- Added an option to hide the \"Videos for you\" timeline module by @vancez in https://github.com/NeoFreeBird/app/pull/159\r\n- Hide the \u201cGame\u201d tab at the top of the timeline when a basketball game is ongoing\r\n- Added an option to reset",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.0/NeoFreeBird-sideloaded-X_7.3.0_12.38.1.ipa",
+          "size": 273143491,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.2.0",
+          "buildVersion": "1",
+          "date": "2026-10-16",
+          "localizedDescription": "# Version 7.2.0\r\n\r\n## New Features\r\n- Added an option to choose the default reply sort\r\n- Updated X to 12.33\r\n- Added an option to hide retweets and quotes from the \u201cFor You\u201d page\r\n- Added option to convert [t.co](http://t.co/) links and remove link tracking by @PEEKPerformer in https://github.com/NeoFreeBird/app/pull/135\r\n- Updated NFB settings to use the new settings design. You now hold the bird (or X) on the For You page to access NFB settings\r\n- Brought back the Tweet source labels!\r\n- Remo",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.2.0/NeoFreeBird-sideloaded-X_7.2.0_12.33.ipa",
+          "size": 262415275,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "7.1.1",
+          "buildVersion": "1",
+          "date": "2026-10-10",
+          "localizedDescription": "# Version 7.1.1\r\n\r\nStarting from v7, NeoFreeBird will use web logins to access the platform. It\u2019s recommended you do a fresh install of this version to avoid conflicts with web and native accounts.\r\n\r\n1. Open the app.\r\n2. Complete the login flow in the web view that shows up (passkeys don\u2019t work here, so make sure you have another form of 2FA if applicable).\r\n3. The app may crash, that\u2019s normal (it helps ensure the credentials are saved).\r\n4. Reopen the app, and you should be at your \u201cFor you\u201d p",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.1.1/NeoFreeBird-sideloaded-X_7.1.1_12.31.1.ipa",
+          "size": 260421912,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
